@@ -1,8 +1,39 @@
 body{
     color: red;
     background-color: #ffccb3;
+    text-align: center;
 
 }
 /* p{
     color: blue;
 } */
+button{
+    height: 50px;
+    width: 80px;
+    border-radius: 15px;
+    /* border-color: red; */
+}
+#pag{
+    text-align: right;
+    /* text-decoration: underline; */
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    /* font-weight: bolder; */
+}
+p{
+    font-weight: bolder;
+}
+#outer{
+    font-size: 25px;
+    height: 200px;
+    width: 300px;
+    background-color: yellow;
+}
+#inner{
+    font-size: 10px;
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    margin: 20px 20px;
+}
