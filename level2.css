@@ -14,13 +14,24 @@ body{
 }
 #hea{
     color: black;
-    background-color: gray;
+    /* background-color: gray; */
     height: 200px;
     width: 200px;
     text-align: center;
     border: 3px dashed orange;
     border-radius: 50%;
     padding: 10px;
+}
+#in{ color: red;
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border: 3px solid blue;
+    border-radius: 50%;
+    margin: 25% 25%;
+
+
 }
 #bird{
     height: 200px;
@@ -33,4 +44,39 @@ body{
     background-position: center;
     padding: 10px;
     
+}
+#pd{
+    height: 200px;
+    width: 200px;
+    border: 3px solid red;
+    border-radius: 50%;
+    padding: 20px;
+    background-color: yellow;
+}
+#amazon{
+    color: orange;
+    background-color: #0f1111;
+    height: 60px;
+    width: 100%;
+    border: 5px solid white;
+    padding: 10px;
+
+}
+#color{
+    color: orange;
+}
+a{
+    color: white;
+    margin-left: 150px;
+    text-decoration: none;
+}
+#c{
+    margin-right: 150px;
+}
+#input{
+   border: 2px solid orange;
+}
+#button{
+    color: white;
+    background-color: orange;
 }
