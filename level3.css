@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    background-color: bisque;
+}
+.text{
+    display: inline;
+    
+}
+.tex{
+    display: block;
+
+}
+#sub{
+    display:block;
+}
+#pa{
+    display: inline-block;
+    margin-bottom: 50px;
+}
+#p{
+    display: inline-block;
+    margin: 10px;
+    
+
+}
+#ad{
+    visibility: hidden;
+}
+div{
+    color: red;
+}
+#box1{
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    background-color: orange;
+    display: inline-block;
+    margin-left: 50px;
+    padding: 30px;
+}
+#box2{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    display: inline-block;
+    margin-left: 50px;
+    text-align: center;
+    padding: 30px;
+}
+#box3{
+    height: 50px;
+    width: 50px;
+    background-color: green;
+    display: inline-block;
+    margin-left: 50px;
+    text-align: center;
+    padding: 30px;
+}
+
