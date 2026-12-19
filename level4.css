@@ -1,0 +1,16 @@
+#box1{
+    color: red;
+    background-color: antiquewhite;
+    height: 200px;
+    width: 200px;
+    font-size: 20px;
+}
+#box2{
+    color: rgb(0, 42, 255);
+    background-color: rgb(180, 204, 167);
+    width: 50%;
+    font-size: 2em;
+    margin-left: 30%;
+    height: 25vh;
+
+}
